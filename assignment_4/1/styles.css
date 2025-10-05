@@ -1,0 +1,139 @@
+/* ===== Global Styles ===== */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #f8fafc, #eef2f3);
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #4a90e2;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* ===== Section Styles ===== */
+section {
+  background-color: white;
+  margin: 40px auto;
+  max-width: 900px;
+  border-radius: 12px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #4a90e2;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+/* ===== Task 0: Responsive Typography ===== */
+.typography-section p {
+  font-size: 16px;
+  text-align: justify;
+  margin-bottom: 0;
+  color: #444;
+}
+
+/* ===== Task 1: Responsive Layout ===== */
+.boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.box {
+  flex: 1 1 100%;
+  min-height: 150px;
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 2px solid transparent;
+}
+
+/* Цвета  */
+.box:nth-child(1) {
+  background-color: #4a90e2;
+}
+.box:nth-child(2) {
+  background-color: #50c878;
+}
+.box:nth-child(3) {
+  background-color: #f5a623;
+}
+
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== MEDIA QUERIES ===== */
+
+/* 📱 Mobile (до 768px) */
+@media (max-width: 767px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+  }
+
+  section {
+    margin: 20px 10px;
+    padding: 20px;
+  }
+
+  .typography-section p {
+    font-size: 15px;
+  }
+
+  .box {
+    flex: 1 1 100%;
+    font-size: 1.1rem;
+  }
+}
+
+/* 💻 Tablet (от 768px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .typography-section p {
+    font-size: 18px;
+  }
+
+  .box {
+    flex: 1 1 45%;
+  }
+}
+
+/* 🖥 Desktop (от 1024px) */
+@media (min-width: 1024px) {
+  .typography-section p {
+    font-size: 20px;
+  }
+
+  .box {
+    flex: 1 1 30%;
+  }
+}
